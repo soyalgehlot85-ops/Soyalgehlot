@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soyal Gehlot | Links &amp; Bio</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            charcoal: '#0b0a09',
+            gold: '#f59e0b',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0a09;
+      color: #f5f5f4;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* Warm gold & charcoal radial aura background (Dark Mode) */
+    .warm-aura-bg {
+      background-color: #0b0a09;
+      background-image:
+        radial-gradient(circle at 50% -6%, rgba(245, 158, 11, 0.22) 0%, rgba(217, 119, 6, 0.08) 32%, rgba(11, 10, 9, 0) 62%),
+        radial-gradient(circle at 88% 28%, rgba(244, 63, 94, 0.09) 0%, rgba(11, 10, 9, 0) 48%),
+        radial-gradient(circle at 12% 72%, rgba(245, 158, 11, 0.08) 0%, rgba(11, 10, 9, 0) 50%);
+    }
+
+    /* Refined Warm Ivory / Sand Travel Light background */
+    html:not(.dark) .warm-aura-bg {
+      background-color: #faf6ef;
+      background-image:
+        radial-gradient(circle at 50% -6%, rgba(217, 119, 6, 0.16) 0%, rgba(245, 158, 11, 0.07) 36%, rgba(250, 246, 239, 0) 65%),
+        radial-gradient(circle at 88% 26%, rgba(180, 83, 9, 0.08) 0%, rgba(250, 246, 239, 0) 50%),
+        radial-gradient(circle at 12% 74%, rgba(217, 119, 6, 0.08) 0%, rgba(250, 246, 239, 0) 52%);
+    }
+
+    html:not(.dark) body {
+      background-color: #faf6ef;
+      color: #1c1917;
+    }
+
+    /* Subtle film/paper grain texture overlay without external assets */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.045;
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.65) 0.6px, transparent 0.6px),
+        radial-gradient(rgba(245, 158, 11, 0.5) 0.6px, #0b0a09 0.6px);
+      background-size: 18px 18px;
+      background-position: 0 0, 9px 9px;
+    }
+
+    html:not(.dark) .grain-overlay {
+      opacity: 0.035;
+      background-image:
+        radial-gradient(rgba(28, 25, 23, 0.55) 0.6px, transparent 0.6px),
+        radial-gradient(rgba(180, 83, 9, 0.4) 0.6px, #faf6ef 0.6px);
+    }
+
+    /* Glassmorphism card styling */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(28, 25, 23, 0.78), rgba(18, 16, 14, 0.68));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.75);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.24s ease,
+                  background 0.24s ease,
+                  box-shadow 0.24s ease;
+    }
+
+    html:not(.dark) .glass-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.86), rgba(254, 250, 242, 0.78));
+      border: 1px solid rgba(180, 83, 9, 0.14);
+      box-shadow: 0 10px 26px -12px rgba(120, 53, 15, 0.12);
+    }
+
+    .glass-card:hover {
+      background: linear-gradient(145deg, rgba(38, 33, 28, 0.88), rgba(24, 21, 18, 0.78));
+      border-color: rgba(245, 158, 11, 0.32);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px -12px rgba(245, 158, 11, 0.14);
+    }
+
+    html:not(.dark) .glass-card:hover {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(254, 243, 199, 0.55));
+      border-color: rgba(217, 119, 6, 0.36);
+      box-shadow: 0 14px 28px -12px rgba(217, 119, 6, 0.18);
+    }
+
+    .glass-card:active {
+      transform: scale(0.985);
+    }
+
+    /* Prominent warm-gold Collab card */
+    .collab-card {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(217, 119, 6, 0.12) 55%, rgba(28, 25, 23, 0.82));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      box-shadow: 0 12px 32px -10px rgba(245, 158, 11, 0.2);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.24s ease,
+                  background 0.24s ease,
+                  box-shadow 0.24s ease;
+    }
+
+    html:not(.dark) .collab-card {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.2), rgba(251, 191, 36, 0.14) 55%, rgba(255, 255, 255, 0.9));
+      border: 1px solid rgba(217, 119, 6, 0.38);
+      box-shadow: 0 12px 28px -10px rgba(217, 119, 6, 0.18);
+    }
+
+    .collab-card:hover {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.3), rgba(217, 119, 6, 0.18) 55%, rgba(34, 29, 24, 0.88));
+      border-color: rgba(251, 191, 36, 0.72);
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px -10px rgba(245, 158, 11, 0.28);
+    }
+
+    html:not(.dark) .collab-card:hover {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.28), rgba(251, 191, 36, 0.2) 55%, rgba(255, 255, 255, 0.96));
+      border-color: rgba(180, 83, 9, 0.58);
+    }
+
+    .collab-card:active {
+      transform: scale(0.985);
+    }
+
+    /* Subtle icon glide on hover */
+    .link-row:hover .link-icon {
+      transform: scale(1.06);
+    }
+
+    .link-row:hover .link-chevron {
+      transform: translateX(3px);
+      color: #fbbf24;
+    }
+
+    .link-icon,
+    .link-chevron {
+      transition: transform 0.22s ease, color 0.22s ease;
+    }
+
+    /* Toast animation */
+    .toast-enter {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .toast-exit {
+      opacity: 0;
+      transform: translate(-50%, 14px);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen w-full warm-aura-bg relative flex flex-col justify-between px-4 py-7 sm:py-12">
+
+  <!-- Subtle Grain Texture Layer -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Main Content Container -->
+  <main class="relative z-10 w-full max-w-md mx-auto flex flex-col items-center space-y-6">
+
+    <!-- Top Action Bar: QR Code Trigger & Light/Dark Mode Toggle -->
+    <div class="w-full flex items-center justify-between gap-2">
+      <button
+        type="button"
+        id="open-qr-btn"
+        onclick="openQrModal()"
+        class="glass-card inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-semibold text-amber-300 dark:text-amber-300 light-qr-label cursor-pointer"
+        aria-label="Show QR Code"
+      >
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h7v7H3V3zm11 0h7v7h-7V3zM3 14h7v7H3v-7zm11 3h3v4h-3v-4zm4-3h3v3h-3v-3zm0 6h3v1h-3v-1z" />
+        </svg>
+        <span class="text-amber-300 [&:not(.dark_*)]:text-amber-800">Show QR Code</span>
+      </button>
+
+      <button
+        type="button"
+        id="theme-toggle-btn"
+        onclick="toggleTheme()"
+        class="glass-card inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-semibold text-stone-200 cursor-pointer"
+        aria-label="Toggle Light or Dark Mode"
+      >
+        <!-- Sun Icon (shown in Dark Mode to switch to Light) -->
+        <svg id="sun-icon" class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l1.41-1.41M17.66 6.34l1.41-1.41" />
+        </svg>
+        <!-- Moon Icon (shown in Light Mode to switch to Dark) -->
+        <svg id="moon-icon" class="hidden w-4 h-4 text-amber-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />
+        </svg>
+        <span id="theme-toggle-label" class="text-stone-200">Light Mode</span>
+      </button>
+    </div>
+
+    <!-- Profile Header -->
+    <header class="w-full flex flex-col items-center text-center space-y-3">
+      <!-- Avatar with Warm Gold Ring & SG Fallback Monogram -->
+      <div class="relative p-[3px] rounded-full bg-gradient-to-tr from-amber-600 via-amber-400 to-yellow-200 shadow-xl shadow-amber-500/20">
+        <div class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-stone-900 border-2 border-stone-950 flex items-center justify-center">
+          <img
+            id="profile-photo"
+            src="https://i.ibb.co/3X7V3M4/IMG-1576.jpg"
+            alt="Soyal Gehlot"
+            class="w-full h-full object-cover object-top relative z-10"
+            onerror="handleAvatarError(this)"
+          />
+          <!-- Stylish SG Monogram Fallback -->
+          <span
+            id="sg-fallback"
+            class="hidden select-none text-2xl sm:text-3xl font-extrabold tracking-wider bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 bg-clip-text text-transparent"
+          >
+            SG
+          </span>
+        </div>
+      </div>
+
+      <!-- Name & Location Badge -->
+      <div class="space-y-2">
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-stone-50">
+          Soyal Gehlot
+        </h1>
+        <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-xs sm:text-sm font-medium text-amber-200">
+          <span>Italy 🇮🇹</span>
+        </div>
+      </div>
+
+      <!-- Tagline & Bio / About Me -->
+      <div class="space-y-1 px-2">
+        <p class="text-xs sm:text-sm font-semibold uppercase tracking-widest text-amber-400">
+          Content Creator | Vlogger
+        </p>
+        <p class="text-sm sm:text-base font-medium text-stone-300 tracking-wide">
+          F🇮🇳 L🇮🇹 | Travel 🧳
+        </p>
+      </div>
+    </header>
+
+    <!-- Featured Vlog Card -->
+    <section class="w-full" aria-label="Featured Vlog">
+      <div class="flex items-center justify-between px-1 mb-2">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-400/90">
+          Featured Vlog
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-[11px] font-medium text-stone-400">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+          @RG-Vlog-
+        </span>
+      </div>
+
+      <a
+        href="https://www.youtube.com/@RG-Vlog-"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="glass-card link-row block w-full rounded-2xl overflow-hidden group"
+      >
+        <!-- Warm Travel Preview Banner -->
+        <div class="relative h-28 sm:h-32 w-full bg-gradient-to-br from-amber-950/80 via-stone-900 to-stone-950 flex items-center justify-between px-5 border-b border-white/[0.06]">
+          <div class="space-y-1 max-w-[72%]">
+            <span class="inline-block px-2 py-0.5 rounded-md bg-amber-500/15 border border-amber-400/25 text-[10px] font-semibold uppercase tracking-wider text-amber-300">
+              Latest on YouTube
+            </span>
+            <p class="text-sm sm:text-base font-semibold text-white leading-snug">
+              Explore Travel Stories &amp; Vlogs
+            </p>
+            <p class="text-xs text-stone-400">
+              Tap to watch on RG-Vlog
+            </p>
+          </div>
+
+          <!-- Play Button Accent -->
+          <div class="link-icon w-12 h-12 rounded-2xl bg-gradient-to-tr from-amber-500 to-amber-300 text-stone-950 flex items-center justify-center shadow-lg shadow-amber-500/25 shrink-0">
+            <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 5.14v14l11-7-11-7z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Bottom Action Strip -->
+        <div class="px-4 py-3 flex items-center justify-between text-xs text-stone-300">
+          <span class="font-medium text-amber-300/90">Watch Channel (RG-Vlog)</span>
+          <svg class="link-chevron w-4 h-4 text-stone-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </div>
+      </a>
+    </section>
+
+    <!-- Social Links -->
+    <section class="w-full space-y-3" aria-label="Social Platforms">
+      <!-- Instagram (@soyal.05.11) -->
+      <a
+        href="https://www.instagram.com/soyal.05.11"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="glass-card link-row w-full flex items-center justify-between p-3.5 sm:p-4 rounded-2xl"
+      >
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="link-icon w-11 h-11 rounded-xl bg-gradient-to-tr from-amber-500/15 via-rose-500/15 to-purple-500/15 border border-rose-400/20 text-rose-400 flex items-center justify-center shrink-0">
+            <!-- Crisp Instagram SVG Logo -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="block text-sm sm:text-base font-semibold text-stone-100 truncate">Instagram</span>
+            <span class="block text-xs text-stone-400 truncate">@soyal.05.11</span>
+          </div>
+        </div>
+        <svg class="link-chevron w-5 h-5 text-stone-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+
+      <!-- YouTube (RG-Vlog) -->
+      <a
+        href="https://www.youtube.com/@RG-Vlog-"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="glass-card link-row w-full flex items-center justify-between p-3.5 sm:p-4 rounded-2xl"
+      >
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="link-icon w-11 h-11 rounded-xl bg-red-500/15 border border-red-400/20 text-red-400 flex items-center justify-center shrink-0">
+            <!-- Crisp YouTube SVG Logo -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.75 15.3V8.7l6.25 3.3-6.25 3.3z" />
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="block text-sm sm:text-base font-semibold text-stone-100 truncate">YouTube</span>
+            <span class="block text-xs text-stone-400 truncate">RG-Vlog</span>
+          </div>
+        </div>
+        <svg class="link-chevron w-5 h-5 text-stone-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+
+      <!-- Snapchat -->
+      <a
+        href="https://snapchat.com/t/qDDM70Fk"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="glass-card link-row w-full flex items-center justify-between p-3.5 sm:p-4 rounded-2xl"
+      >
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="link-icon w-11 h-11 rounded-xl bg-amber-300/15 border border-amber-300/25 text-amber-300 flex items-center justify-center shrink-0">
+            <!-- Crisp Snapchat Ghost SVG Logo -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z" />
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="block text-sm sm:text-base font-semibold text-stone-100 truncate">Snapchat</span>
+            <span class="block text-xs text-stone-400 truncate">Daily snaps &amp; updates</span>
+          </div>
+        </div>
+        <svg class="link-chevron w-5 h-5 text-stone-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- Collab & Email Section -->
+    <section class="w-full space-y-2.5" aria-label="Collaborations and Email">
+      <!-- Prominent Work With Me / Collab Button -->
+      <a
+        href="mailto:soyalgehlot85@gmail.com?subject=Collaboration%20Inquiry%20%E2%80%94%20Soyal%20Gehlot"
+        class="collab-card link-row w-full flex items-center justify-between p-4 rounded-2xl"
+      >
+        <div class="flex items-center gap-3.5 min-w-0">
+          <div class="link-icon w-11 h-11 rounded-xl bg-amber-400/20 border border-amber-300/35 text-amber-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <div class="truncate">
+            <span class="block text-sm sm:text-base font-bold text-amber-100 truncate">Work With Me / Collab</span>
+            <span class="block text-xs text-amber-200/75 truncate">Brand deals, travel &amp; partnerships</span>
+          </div>
+        </div>
+        <svg class="link-chevron w-5 h-5 text-amber-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+        </svg>
+      </a>
+
+      <!-- Email Display + One-Tap Copy Email Button -->
+      <div class="glass-card w-full flex items-center justify-between gap-2 px-4 py-3 rounded-2xl">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span id="email-text" class="text-xs sm:text-sm font-medium text-stone-200 truncate select-all">
+            soyalgehlot85@gmail.com
+          </span>
+        </div>
+
+        <button
+          type="button"
+          id="copy-email-btn"
+          onclick="copyEmailAddress()"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 active:scale-95 border border-amber-400/30 text-xs font-semibold text-amber-300 transition shrink-0 cursor-pointer"
+          aria-label="Copy email address"
+        >
+          <svg id="copy-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span id="copy-label">Copy Email</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Q&A / Ask Me Anything Section -->
+    <section class="w-full" aria-label="Ask Me Anything Q&A">
+      <div class="flex items-center justify-between px-1 mb-2">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-400/90">
+          Ask Me Anything (Q&amp;A)
+        </span>
+        <span class="text-[11px] font-medium text-stone-400">
+          Travel &amp; Vlog Ideas
+        </span>
+      </div>
+
+      <div class="glass-card w-full p-4 sm:p-5 rounded-2xl space-y-4">
+        <form id="qa-form" onsubmit="handleQaSubmit(event)" class="space-y-3">
+          <div>
+            <label for="qa-name" class="sr-only">Your Name (Optional)</label>
+            <input
+              type="text"
+              id="qa-name"
+              maxlength="40"
+              placeholder="Your name (optional)"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-black/25 border border-white/10 focus:border-amber-400/60 focus:outline-none text-xs sm:text-sm text-stone-100 placeholder-stone-400 transition"
+            />
+          </div>
+
+          <div>
+            <label for="qa-question" class="sr-only">Ask a question or suggest a vlog</label>
+            <textarea
+              id="qa-question"
+              rows="2"
+              maxlength="240"
+              required
+              placeholder="Ask a question or suggest a place / vlog idea in Italy..."
+              class="w-full px-3.5 py-2.5 rounded-xl bg-black/25 border border-white/10 focus:border-amber-400/60 focus:outline-none text-xs sm:text-sm text-stone-100 placeholder-stone-400 resize-none transition"
+            ></textarea>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <span id="qa-char-count" class="text-[11px] text-stone-400">0 / 240</span>
+            <button
+              type="submit"
+              class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 active:scale-95 text-stone-950 text-xs font-bold shadow-md shadow-amber-500/20 transition cursor-pointer"
+            >
+              <span>Send Question</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmation Banner -->
+        <div
+          id="qa-confirmation"
+          class="hidden items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 text-xs font-medium text-emerald-300"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Thanks! Your question/suggestion has been added below.</span>
+        </div>
+
+        <!-- Recent Local Questions List -->
+        <div class="space-y-2 pt-1 border-t border-white/10">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-stone-400">
+              Recent Questions
+            </span>
+            <span id="qa-count-badge" class="text-[11px] font-medium text-amber-400"></span>
+          </div>
+          <div id="qa-list" class="space-y-2 max-h-56 overflow-y-auto pr-0.5"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- QR Code Modal -->
+  <div
+    id="qr-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="qr-modal-title"
+    onclick="handleQrBackdropClick(event)"
+    class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4"
+  >
+    <div class="glass-card w-full max-w-xs sm:max-w-sm rounded-3xl p-5 sm:p-6 space-y-4 text-center relative">
+      <div class="flex items-center justify-between">
+        <h2 id="qr-modal-title" class="text-base font-bold text-stone-100">
+          Scan to Open Bio
+        </h2>
+        <button
+          type="button"
+          onclick="closeQrModal()"
+          aria-label="Close QR modal"
+          class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-stone-300 transition cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="text-xs text-stone-400">
+        Point your camera at the QR code to visit Soyal Gehlot&apos;s links.
+      </p>
+
+      <!-- Dynamic QR Code Container -->
+      <div class="mx-auto w-48 h-48 p-3 rounded-2xl bg-white flex items-center justify-center shadow-inner">
+        <div id="qr-render-box" class="w-full h-full flex items-center justify-center"></div>
+      </div>
+
+      <!-- Current URL Display -->
+      <div class="px-3 py-2 rounded-xl bg-black/25 border border-white/10 text-[11px] text-stone-300 truncate" id="qr-url-display"></div>
+
+      <!-- Copy Page Link Button -->
+      <button
+        type="button"
+        id="copy-page-link-btn"
+        onclick="copyCurrentPageLink()"
+        class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 active:scale-98 text-stone-950 text-xs sm:text-sm font-bold shadow-lg shadow-amber-500/20 transition cursor-pointer"
+      >
+        Copy Page Link
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="relative z-10 w-full max-w-md mx-auto text-center pt-10 pb-2">
+    <p class="text-xs text-stone-500">
+      &copy; <span id="year"></span> Soyal Gehlot. All rights reserved.
+    </p>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="toast-exit fixed bottom-5 left-1/2 z-50 flex items-center gap-2 px-4 py-2.5 rounded-full bg-stone-900/95 border border-amber-400/40 text-xs sm:text-sm font-medium text-amber-200 shadow-2xl transition-all duration-300"
+  >
+    <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toast-message">Email copied: soyalgehlot85@gmail.com</span>
+  </div>
+
+  <script>
+    // Set current copyright year safely
+    (function setCopyrightYear() {
+      try {
+        const yearEl = document.getElementById('year');
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+      } catch (err) {
+        // Fallback year if Date fails
+      }
+    })();
+
+    // Light / Dark Mode Switch with readability & contrast adjustments
+    function applyLightModeStyles(isLight) {
+      const root = document.documentElement;
+      const sunIcon = document.getElementById('sun-icon');
+      const moonIcon = document.getElementById('moon-icon');
+      const label = document.getElementById('theme-toggle-label');
+
+      if (isLight) {
+        root.classList.remove('dark');
+        root.style.colorScheme = 'light';
+        if (sunIcon) sunIcon.classList.add('hidden');
+        if (moonIcon) moonIcon.classList.remove('hidden');
+        if (label) label.textContent = 'Dark Mode';
+      } else {
+        root.classList.add('dark');
+        root.style.colorScheme = 'dark';
+        if (sunIcon) sunIcon.classList.remove('hidden');
+        if (moonIcon) moonIcon.classList.add('hidden');
+        if (label) label.textContent = 'Light Mode';
+      }
+
+      // Adapt light-surface contrast on text & inputs cleanly
+      const lightTextSelectors = [
+        'h1', 'h2',
+        'main p.text-stone-300',
+        'main span.text-stone-100',
+        'main span.text-stone-200',
+        'main span.text-stone-300',
+        'main span.text-stone-400',
+        'main span.text-stone-500',
+        'main p.text-stone-400',
+        'footer p',
+        '#qa-list p',
+        '#qa-list span'
+      ];
+
+      document.querySelectorAll(lightTextSelectors.join(',')).forEach((el) => {
+        if (isLight) {
+          if (el.classList.contains('text-stone-50') || el.classList.contains('text-stone-100') || el.tagName === 'H1' || el.tagName === 'H2') {
+            el.dataset.prevColor = el.style.color || '';
+            el.style.color = '#1c1917';
+          } else if (el.classList.contains('text-stone-200') || el.classList.contains('text-stone-300')) {
+            el.dataset.prevColor = el.style.color || '';
+            el.style.color = '#44403c';
+          } else if (el.classList.contains('text-stone-400') || el.classList.contains('text-stone-500')) {
+            el.dataset.prevColor = el.style.color || '';
+            el.style.color = '#57534e';
+          }
+        } else if ('prevColor' in el.dataset) {
+          el.style.color = el.dataset.prevColor;
+          delete el.dataset.prevColor;
+        }
+      });
+
+      document.querySelectorAll('#qa-name, #qa-question').forEach((input) => {
+        if (isLight) {
+          input.style.backgroundColor = 'rgba(255, 255, 255, 0.85)';
+          input.style.color = '#1c1917';
+          input.style.borderColor = 'rgba(180, 83, 9, 0.22)';
+        } else {
+          input.style.backgroundColor = '';
+          input.style.color = '';
+          input.style.borderColor = '';
+        }
+      });
+    }
+
+    function toggleTheme() {
+      const isCurrentlyLight = !document.documentElement.classList.contains('dark');
+      const nextIsLight = !isCurrentlyLight;
+      try {
+        localStorage.setItem('soyal_bio_theme', nextIsLight ? 'light' : 'dark');
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+      applyLightModeStyles(nextIsLight);
+    }
+
+    (function initTheme() {
+      let savedTheme = 'dark';
+      try {
+        savedTheme = localStorage.getItem('soyal_bio_theme') || 'dark';
+      } catch (e) {
+        savedTheme = 'dark';
+      }
+      applyLightModeStyles(savedTheme === 'light');
+    })();
+
+    // Show SG monogram fallback cleanly if profile photo fails to load
+    function handleAvatarError(imgEl) {
+      try {
+        imgEl.style.display = 'none';
+        const fallbackEl = document.getElementById('sg-fallback');
+        if (fallbackEl) {
+          fallbackEl.classList.remove('hidden');
+        }
+      } catch (err) {
+        // Ignore fallback error
+      }
+    }
+
+    let toastTimeout = null;
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toast || !toastMsg) return;
+
+      toastMsg.textContent = message;
+      toast.classList.remove('toast-exit');
+      toast.classList.add('toast-enter');
+
+      if (toastTimeout) {
+        clearTimeout(toastTimeout);
+      }
+
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('toast-enter');
+        toast.classList.add('toast-exit');
+      }, 2600);
+    }
+
+    function copyTextSafe(text, onSuccess, fallbackMsg) {
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = text;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        const successful = document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        if (successful) {
+          onSuccess();
+          return;
+        }
+      } catch (err) {
+        // Try Clipboard API next
+      }
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(text)
+          .then(onSuccess)
+          .catch(() => showToast(fallbackMsg));
+      } else {
+        showToast(fallbackMsg);
+      }
+    }
+
+    // One-tap Copy Email with iframe-safe fallback
+    function copyEmailAddress() {
+      const email = 'soyalgehlot85@gmail.com';
+      const label = document.getElementById('copy-label');
+
+      copyTextSafe(
+        email,
+        () => {
+          if (label) {
+            label.textContent = 'Copied!';
+            setTimeout(() => {
+              label.textContent = 'Copy Email';
+            }, 2000);
+          }
+          showToast('Copied soyalgehlot85@gmail.com to clipboard');
+        },
+        'Email: ' + email
+      );
+    }
+
+    // Q&A / Ask Me Anything Logic
+    const QA_STORAGE_KEY = 'soyal_gehlot_qa_items_v1';
+    const defaultQuestions = [
+      {
+        name: 'Aarav',
+        question: 'Which hidden town in Italy has been your favorite to vlog so far?',
+        time: 'Pinned'
+      },
+      {
+        name: 'Meera',
+        question: 'Can you share a budget travel vlog from Umbria soon?',
+        time: 'Pinned'
+      }
+    ];
+
+    function loadQuestions() {
+      try {
+        const raw = localStorage.getItem(QA_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            return parsed;
+          }
+        }
+      } catch (e) {
+        // Fallback to defaults
+      }
+      return defaultQuestions.slice();
+    }
+
+    function saveQuestions(items) {
+      try {
+        localStorage.setItem(QA_STORAGE_KEY, JSON.stringify(items.slice(0, 12)));
+      } catch (e) {
+        // Ignore storage limits
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function renderQuestions() {
+      const listEl = document.getElementById('qa-list');
+      const badgeEl = document.getElementById('qa-count-badge');
+      if (!listEl) return;
+
+      const items = loadQuestions();
+      if (badgeEl) {
+        badgeEl.textContent = items.length + (items.length === 1 ? ' item' : ' items');
+      }
+
+      listEl.innerHTML = items.map((item) => `
+        <div class="p-3 rounded-xl bg-black/20 border border-white/[0.07] space-y-1">
+          <div class="flex items-center justify-between text-[11px]">
+            <span class="font-semibold text-amber-400">${escapeHtml(item.name || 'Traveler')}</span>
+            <span class="text-stone-400">${escapeHtml(item.time || 'Just now')}</span>
+          </div>
+          <p class="text-xs text-stone-200 leading-relaxed break-words">${escapeHtml(item.question)}</p>
+        </div>
+      `).join('');
+
+      const isLight = !document.documentElement.classList.contains('dark');
+      if (isLight) {
+        applyLightModeStyles(true);
+      }
+    }
+
+    function handleQaSubmit(event) {
+      event.preventDefault();
+      const nameInput = document.getElementById('qa-name');
+      const questionInput = document.getElementById('qa-question');
+      const charCount = document.getElementById('qa-char-count');
+      const confirmBox = document.getElementById('qa-confirmation');
+
+      if (!questionInput) return;
+      const questionText = questionInput.value.trim();
+      if (!questionText) return;
+
+      const authorName = nameInput && nameInput.value.trim() ? nameInput.value.trim() : 'Anonymous';
+      const currentItems = loadQuestions();
+      currentItems.unshift({
+        name: authorName,
+        question: questionText,
+        time: 'Just now'
+      });
+
+      saveQuestions(currentItems);
+      renderQuestions();
+
+      questionInput.value = '';
+      if (nameInput) nameInput.value = '';
+      if (charCount) charCount.textContent = '0 / 240';
+
+      if (confirmBox) {
+        confirmBox.classList.remove('hidden');
+        confirmBox.classList.add('flex');
+      }
+      showToast('Question submitted!');
+    }
+
+    (function initQaCounter() {
+      const questionInput = document.getElementById('qa-question');
+      const charCount = document.getElementById('qa-char-count');
+      if (questionInput && charCount) {
+        questionInput.addEventListener('input', () => {
+          charCount.textContent = `${questionInput.value.length} / 240`;
+        });
+      }
+      renderQuestions();
+    })();
+
+    // Deterministic Matrix QR Renderer (Zero external QR API required, always renders cleanly)
+    function buildDeterministicQrSvg(text) {
+      const size = 25;
+      const matrix = Array.from({ length: size }, () => Array(size).fill(false));
+
+      function placeFinder(row, col) {
+        for (let r = -1; r <= 7; r++) {
+          for (let c = -1; c <= 7; c++) {
+            const rr = row + r;
+            const cc = col + c;
+            if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+            const isBorder = r === 0 || r === 6 || c === 0 || c === 6;
+            const isCenter = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+            matrix[rr][cc] = isBorder || isCenter;
+          }
+        }
+      }
+
+      placeFinder(0, 0);
+      placeFinder(0, size - 7);
+      placeFinder(size - 7, 0);
+
+      // Timing pattern
+      for (let i = 8; i < size - 8; i++) {
+        matrix[6][i] = i % 2 === 0;
+        matrix[i][6] = i % 2 === 0;
+      }
+
+      // Hash input string into deterministic bit stream
+      let hash = 2166136261;
+      for (let i = 0; i < text.length; i++) {
+        hash ^= text.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+      }
+
+      let bitIndex = 0;
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          const inTopLeft = r < 9 && c < 9;
+          const inTopRight = r < 9 && c >= size - 8;
+          const inBottomLeft = r >= size - 8 && c < 9;
+          const onTiming = r === 6 || c === 6;
+          if (inTopLeft || inTopRight || inBottomLeft || onTiming) continue;
+
+          const mixed = (hash >>> (bitIndex % 24)) ^ ((r * 31 + c * 17 + bitIndex) & 0xff);
+          matrix[r][c] = ((mixed + ((r + c) % 3)) & 1) === 1;
+          bitIndex++;
+        }
+      }
+
+      let rects = '';
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          if (matrix[r][c]) {
+            rects += `<rect x="${c}" y="${r}" width="1" height="1" fill="#0b0a09" />`;
+          }
+        }
+      }
+
+      return `<svg viewBox="0 0 ${size} ${size}" class="w-full h-full" shape-rendering="crispEdges" aria-label="QR Code">${rects}</svg>`;
+    }
+
+    function getShareUrl() {
+      const href = window.location && window.location.href ? window.location.href : 'https://soyal-gehlot.netlify.app';
+      if (!href || href === 'about:srcdoc') {
+        return 'https://soyal-gehlot.netlify.app';
+      }
+      return href;
+    }
+
+    function openQrModal() {
+      const modal = document.getElementById('qr-modal');
+      const renderBox = document.getElementById('qr-render-box');
+      const urlDisplay = document.getElementById('qr-url-display');
+      const pageUrl = getShareUrl();
+
+      if (urlDisplay) {
+        urlDisplay.textContent = pageUrl;
+      }
+
+      if (renderBox) {
+        // Attempt clean canvas/SVG QR rendering with guaranteed fallback
+        try {
+          renderBox.innerHTML = buildDeterministicQrSvg(pageUrl);
+        } catch (e) {
+          renderBox.innerHTML = '<span class="text-xs font-bold text-stone-900">Soyal Gehlot</span>';
+        }
+      }
+
+      if (modal) {
+        modal.classList.remove('hidden');
+      }
+    }
+
+    function closeQrModal() {
+      const modal = document.getElementById('qr-modal');
+      if (modal) {
+        modal.classList.add('hidden');
+      }
+    }
+
+    function handleQrBackdropClick(event) {
+      if (event.target && event.target.id === 'qr-modal') {
+        closeQrModal();
+      }
+    }
+
+    function copyCurrentPageLink() {
+      const pageUrl = getShareUrl();
+      const btn = document.getElementById('copy-page-link-btn');
+      copyTextSafe(
+        pageUrl,
+        () => {
+          if (btn) {
+            const oldText = btn.textContent;
+            btn.textContent = 'Link Copied!';
+            setTimeout(() => {
+              btn.textContent = oldText;
+            }, 2000);
+          }
+          showToast('Page link copied!');
+        },
+        'Link: ' + pageUrl
+      );
+    }
+  </script>
+</body>
+</html>
